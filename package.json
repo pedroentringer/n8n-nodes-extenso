@@ -1,0 +1,34 @@
+{
+  "name": "n8n-nodes-extenso",
+  "version": "0.1.0",
+  "description": "n8n community node wrapper for 'extenso'",
+  "keywords": [
+    "n8n-community-node-package",
+    "n8n",
+    "extenso",
+    "portuguese"
+  ],
+  "license": "MIT",
+  "main": "dist/nodes/Extenso/Extenso.node.js",
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build"
+  },
+  "files": [
+    "dist"
+  ],
+  "n8n": {
+    "n8nNodesApiVersion": 1,
+    "nodes": [
+      "dist/nodes/Extenso/Extenso.node.js"
+    ]
+  },
+  "dependencies": {
+    "extenso": "^2.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.30",
+    "n8n-workflow": "^1.82.0",
+    "typescript": "^5.4.5"
+  }
+}
